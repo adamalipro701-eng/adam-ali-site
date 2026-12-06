@@ -393,7 +393,7 @@ footer span {
 
   <div class="profile">
     <div class="initials">AA</div>
-    <img src="my-photo.jpg" alt="صورتي الشخصية"
+    <img src="FEC2F34D-823C-421C-BC07-76C8DD046B30(1).webp" alt="صورتي الشخصية"
       onerror="this.style.display='none'">
   </div>
 </section>
